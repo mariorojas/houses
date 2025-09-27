@@ -68,16 +68,16 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-8">
           {/* Brand Name and Tagline */}
           <div className="text-center">
-            <h1 className="text-7xl md:text-8xl font-bold tracking-[-0.02em] lowercase mb-2 leading-none">
+            <h1 className="text-7xl md:text-8xl font-bold tracking-[-0.03em] lowercase mb-2 leading-none">
               houses
             </h1>
-            <p className="text-md font-light italic max-w-3xl mx-auto leading-relaxed text-[#4a4a4a] mb-16">
+            <p className="text-md font-normal italic max-w-3xl mx-auto leading-relaxed text-[#4a4a4a] mb-16">
               A relationship based collection of places that honor history, locale, and artisanship.
             </p>
           </div>
 
           {/* Navigation */}
-          <nav className="flex justify-center items-center mb-4">
+          <nav className="flex justify-center items-center mb-8">
             <a href="#" className="text-sm font-bold tracking-[0.15em] uppercase hover:opacity-60 transition-opacity duration-300 mx-8">
               PLACES
             </a>
@@ -106,10 +106,10 @@ export default function Home() {
                 />
               </div>
               <div className="text-center">
-                <h3 className="text-sm font-medium tracking-[0.1em] uppercase mb-2 leading-tight">
+                <h3 className="text-sm font-bold tracking-[0.1em] uppercase mb-1 leading-tight">
                   {house.name}
                 </h3>
-                <p className="text-sm font-light italic text-[#666]">
+                <p className="text-sm font-normal text-[#666]">
                   {house.location}
                 </p>
               </div>
@@ -121,7 +121,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t border-gray-300 py-10">
         <div className="max-w-6xl mx-auto px-8">
-          <div className="flex justify-between items-center text-xs font-light">
+          <div className="flex justify-between items-center text-sm font-normal">
             <div className="flex space-x-8">
               <a href="#" className="hover:opacity-60 transition-opacity duration-300">
                 privacy policy
