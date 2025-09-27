@@ -95,7 +95,7 @@ export default function Home() {
       <main className="max-w-6xl mx-auto px-8 pb-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
           {houses.map((house) => (
-            <div key={house.id} className="group cursor-pointer">
+            <div key={house.id} className="group cursor-pointer border border-gray-200 p-4">
               <div className="aspect-square bg-gray-100 overflow-hidden mb-6 group-hover:opacity-85 transition-opacity duration-500">
                 <Image
                   src={house.image}
