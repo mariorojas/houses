@@ -1,117 +1,143 @@
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
+
+// Placeholder house data
+const houses = [
+  {
+    id: 1,
+    name: "KAMIMEGURO KOMINKA",
+    location: "Tokyo, Japan",
+    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 2,
+    name: "JARDIN PRIM",
+    location: "Juarez, Mexico City, Mexico",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 3,
+    name: "M33",
+    location: "Seattle, Washington, USA",
+    image: "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 4,
+    name: "CASA BOSQUES PENSION",
+    location: "Mexico City, Mexico",
+    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 5,
+    name: "LA COLORADA DE TACUBAYA",
+    location: "Mexico City, Mexico",
+    image: "https://images.unsplash.com/photo-1600566753190-17f63ba14474?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 6,
+    name: "HARRY'S GUEST HOUSE",
+    location: "Los Angeles, CA, USA",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 7,
+    name: "GJELINA HOTEL",
+    location: "Venice Beach, CA, USA",
+    image: "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 8,
+    name: "GJUSTA APARTMENT",
+    location: "Venice Beach, CA, USA",
+    image: "https://images.unsplash.com/photo-1600566753086-5f52b390c8d2?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    id: 9,
+    name: "ESTUDIO YAZBEK",
+    location: "Mexico City, Mexico",
+    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&h=400&fit=crop&crop=center"
+  }
+];
 
 export default function Home() {
+  const currentYear = new Date().getFullYear();
+
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex flex-col gap-4 items-center">
-          <h2 className="text-lg font-semibold">shadcn/ui Components Demo</h2>
-          <div className="flex gap-2 flex-wrap justify-center">
-            <Button>Default</Button>
-            <Button variant="secondary">Secondary</Button>
-            <Button variant="destructive">Destructive</Button>
-            <Button variant="outline">Outline</Button>
-            <Button variant="ghost">Ghost</Button>
-            <Button variant="link">Link</Button>
+    <div className="min-h-screen bg-[#faf9f7] text-[#2c2c2c]">
+      {/* Header */}
+      <header className="pt-16 pb-12">
+        <div className="max-w-6xl mx-auto px-8">
+          {/* Brand Name and Tagline */}
+          <div className="text-center">
+            <h1 className="text-7xl md:text-8xl font-bold tracking-[0.02em] lowercase mb-6 leading-none">
+              houses
+            </h1>
+            <p className="text-lg font-light italic max-w-3xl mx-auto leading-relaxed text-[#4a4a4a] mb-8">
+              A relationship based collection of places that honor history, locale, and artisanship.
+            </p>
           </div>
-        </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <Button asChild>
-            <a
-              href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Image
-                className="dark:invert mr-2"
-                src="/vercel.svg"
-                alt="Vercel logomark"
-                width={20}
-                height={20}
-              />
-              Deploy now
+          {/* Navigation */}
+          <nav className="flex justify-center items-center mb-8">
+            <a href="#" className="text-sm font-bold tracking-[0.15em] uppercase hover:opacity-60 transition-opacity duration-300 mx-8">
+              PLACES
             </a>
-          </Button>
-          <Button variant="outline" asChild>
-            <a
-              href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Read our docs
+            <a href="#" className="text-sm font-bold tracking-[0.15em] uppercase hover:opacity-60 transition-opacity duration-300 mx-8">
+              LATEST
             </a>
-          </Button>
+            <a href="#" className="text-sm font-bold tracking-[0.15em] uppercase hover:opacity-60 transition-opacity duration-300 mx-8">
+              CONTACT
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Main Content - Mosaic Grid */}
+      <main className="max-w-6xl mx-auto px-8 pb-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+          {houses.map((house) => (
+            <div key={house.id} className="group cursor-pointer">
+              <div className="aspect-square bg-gray-100 overflow-hidden mb-6 group-hover:opacity-85 transition-opacity duration-500">
+                <Image
+                  src={house.image}
+                  alt={house.name}
+                  width={400}
+                  height={400}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="text-center">
+                <h3 className="text-sm font-medium tracking-[0.1em] uppercase mb-2 leading-tight">
+                  {house.name}
+                </h3>
+                <p className="text-sm font-light italic text-[#666]">
+                  {house.location}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+
+      {/* Footer */}
+      <footer className="border-t border-gray-300 py-10">
+        <div className="max-w-6xl mx-auto px-8">
+          <div className="flex justify-between items-center text-xs font-light">
+            <div className="flex space-x-8">
+              <a href="#" className="hover:opacity-60 transition-opacity duration-300">
+                privacy policy
+              </a>
+              <a href="#" className="hover:opacity-60 transition-opacity duration-300">
+                terms + conditions
+              </a>
+              <a href="#" className="hover:opacity-60 transition-opacity duration-300">
+                instagram
+              </a>
+            </div>
+            <div className="text-[#666]">
+              © {currentYear} houses
+            </div>
+          </div>
+        </div>
       </footer>
     </div>
   );
