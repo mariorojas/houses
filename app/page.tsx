@@ -18,7 +18,7 @@ const houses = [
     id: 3,
     name: "M33",
     location: "Seattle, Washington, USA",
-    image: "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=400&h=400&fit=crop&crop=center"
+    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=400&fit=crop&crop=center"
   },
   {
     id: 4,
@@ -30,7 +30,7 @@ const houses = [
     id: 5,
     name: "LA COLORADA DE TACUBAYA",
     location: "Mexico City, Mexico",
-    image: "https://images.unsplash.com/photo-1600566753190-17f63ba14474?w=400&h=400&fit=crop&crop=center"
+    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&h=400&fit=crop&crop=center"
   },
   {
     id: 6,
@@ -42,13 +42,13 @@ const houses = [
     id: 7,
     name: "GJELINA HOTEL",
     location: "Venice Beach, CA, USA",
-    image: "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=400&h=400&fit=crop&crop=center"
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=400&fit=crop&crop=center"
   },
   {
     id: 8,
     name: "GJUSTA APARTMENT",
     location: "Venice Beach, CA, USA",
-    image: "https://images.unsplash.com/photo-1600566753086-5f52b390c8d2?w=400&h=400&fit=crop&crop=center"
+    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=400&fit=crop&crop=center"
   },
   {
     id: 9,
