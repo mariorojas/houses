@@ -68,7 +68,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-8">
           {/* Brand Name and Tagline */}
           <div className="text-center">
-            <h1 className="text-7xl md:text-8xl font-bold tracking-[0.02em] lowercase mb-2 leading-none">
+            <h1 className="text-7xl md:text-8xl font-bold tracking-[-0.02em] lowercase mb-2 leading-none">
               houses
             </h1>
             <p className="text-md font-light italic max-w-3xl mx-auto leading-relaxed text-[#4a4a4a] mb-16">
