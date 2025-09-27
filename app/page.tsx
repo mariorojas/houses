@@ -68,16 +68,16 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-8">
           {/* Brand Name and Tagline */}
           <div className="text-center">
-            <h1 className="text-7xl md:text-8xl font-bold tracking-[0.02em] lowercase mb-6 leading-none">
+            <h1 className="text-7xl md:text-8xl font-bold tracking-[0.02em] lowercase mb-2 leading-none">
               houses
             </h1>
-            <p className="text-lg font-light italic max-w-3xl mx-auto leading-relaxed text-[#4a4a4a] mb-8">
+            <p className="text-md font-light italic max-w-3xl mx-auto leading-relaxed text-[#4a4a4a] mb-16">
               A relationship based collection of places that honor history, locale, and artisanship.
             </p>
           </div>
 
           {/* Navigation */}
-          <nav className="flex justify-center items-center mb-8">
+          <nav className="flex justify-center items-center mb-4">
             <a href="#" className="text-sm font-bold tracking-[0.15em] uppercase hover:opacity-60 transition-opacity duration-300 mx-8">
               PLACES
             </a>
